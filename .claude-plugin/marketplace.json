@@ -1,0 +1,8 @@
+{
+  "name": "living-profile",
+  "owner": { "name": "Mustafa Ahmed Shaikh", "url": "https://github.com/MustafaAhmedShaikh" },
+  "description": "Animate your GitHub profile with your own character, in any style.",
+  "plugins": [
+    { "name": "living-profile", "source": "./", "description": "Turns your GitHub profile into one animated page starring your own character, in any style you point to." }
+  ]
+}

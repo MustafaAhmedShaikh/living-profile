@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700">
+<style>.turn{transform-box:fill-box;transform-origin:center;animation:turn 40s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}.back{animation-direction:reverse;animation-duration:26s}.draw{stroke-dasharray:14 10;animation:draw 3s linear infinite}@keyframes draw{to{stroke-dashoffset:-48}}</style>
+<defs><pattern id="fine" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#7CC4FF" stroke-opacity=".12" stroke-width="1.500"/></pattern><pattern id="wide" width="160" height="160" patternUnits="userSpaceOnUse"><path d="M160 0H0V160" fill="none" stroke="#7CC4FF" stroke-opacity=".24" stroke-width="2"/></pattern><radialGradient id="lamp"><stop offset="0" stop-color="#7CC4FF" stop-opacity=".42"/><stop offset="1" stop-color="#7CC4FF" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="700" fill="#0F2C50"/><rect width="1280" height="700" fill="url(#fine)"/><rect width="1280" height="700" fill="url(#wide)"/><circle cx="790" cy="360" r="380" fill="url(#lamp)"/>
+<g fill="none" stroke="#CFE8FF" stroke-width="4">
+<g class="turn"><circle cx="240" cy="330" r="118"/><circle cx="240" cy="330" r="134" stroke-width="22" stroke-dasharray="28 24.600"/><circle cx="240" cy="330" r="34"/><path d="M240 212V296M240 364V448M122 330H206M274 330H358"/></g>
+<g class="turn back"><circle cx="418" cy="224" r="52"/><circle cx="418" cy="224" r="64" stroke-width="18" stroke-dasharray="22 18.200"/><circle cx="418" cy="224" r="16"/></g>
+<path d="M1060 180h150v150h-150zM1060 230h150M1110 180v150"/><path d="M1080 420h120l30 60h-180z"/></g>
+<g fill="none" stroke="#FFD27A" stroke-width="3"><path class="draw" d="M96 510H384M96 496v28M384 496v28"/><path class="draw" d="M1036 180V330M1022 180h28M1022 330h28"/></g>
+</svg>

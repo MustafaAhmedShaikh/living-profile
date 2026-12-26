@@ -1,0 +1,15 @@
+{
+  "name": "living-profile-scripts",
+  "private": true,
+  "type": "module",
+  "description": "Builds an animated GitHub profile page from a character and a profile.json",
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "dependencies": {
+    "sharp": "^0.35.6"
+  },
+  "scripts": {
+    "test": "node --test ../../../tests/page.test.mjs ../../../tests/seams.test.mjs ../../../tests/themes-a.test.mjs ../../../tests/themes-b.test.mjs ../../../tests/pictures.test.mjs"
+  }
+}

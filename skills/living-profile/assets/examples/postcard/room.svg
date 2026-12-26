@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 700">
+<style>.sun{animation:sun 9s ease-in-out infinite}@keyframes sun{50%{transform:translateY(-10px)}}.sea{animation:sea 7s ease-in-out infinite}@keyframes sea{50%{transform:translateX(26px)}}.bird{animation:bird 24s linear infinite}@keyframes bird{from{transform:translate(-80px,30px)}to{transform:translate(1360px,-50px)}}</style>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a1746"/><stop offset=".55" stop-color="#b8456f"/><stop offset="1" stop-color="#ff9a5a"/></linearGradient><linearGradient id="disc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe1a0"/><stop offset="1" stop-color="#ff9a5a"/></linearGradient></defs>
+<rect width="1280" height="700" fill="url(#sky)"/>
+<g class="sun"><circle cx="790" cy="330" r="236" fill="url(#disc)"/></g>
+<g fill="#fff" opacity=".16"><path d="M90 210h190a22 22 0 0 0 0-44h-30a48 48 0 0 0-92-8a34 34 0 0 0-68 52z"/><path d="M1080 270h150a18 18 0 0 0 0-36h-22a40 40 0 0 0-76-6a28 28 0 0 0-52 42z"/></g>
+<path class="bird" d="M0 250q14-16 28 0q14-16 28 0M70 286q10-12 20 0q10-12 20 0" fill="none" stroke="#2a1746" stroke-width="5" stroke-linecap="round"/>
+<path d="M0 452L150 356L262 432L400 330L560 470H0Z" fill="#57245a"/><path d="M1010 470L1120 372L1200 430L1280 366V470Z" fill="#57245a"/>
+<rect y="462" width="1280" height="240" fill="#341a50"/>
+<g class="sea" fill="none" stroke="#ffb27a" stroke-width="5" stroke-linecap="round" opacity=".75"><path d="M60 500h110M250 520h70M390 498h130M1040 504h120M1180 530h60M120 556h90M330 574h140M1060 566h100"/></g>
+<path d="M250 462l24-62l24 62z" fill="#fff3d6"/><path d="M236 466h80l-12 16h-56z" fill="#ff6b9d"/>
+</svg>

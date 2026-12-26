@@ -1,0 +1,31 @@
+{
+  "username": "your-username",
+  "name": "Pip Sparks",
+  "greeting": "Hi, I'm",
+  "headline": "I build *tiny tools* that save people time.",
+  "subline": "Open source, made with too much tea.",
+  "about": "I like *small* problems that annoy a lot of people. I take one, build the *simplest* tool that fixes it, and share it for *free.*",
+  "theme": "ember",
+  "look": {"opening":"squares","cell":"square","line":"cable","badge":"hex"},
+  "scene": {"room":"studio"},
+  "badges": [
+    {"icon":"tools","title":"Four tools","text":"ready to try","link":"https://example.com"},
+    {"icon":"code","title":"Open source","text":"every one of them","link":"https://example.com/tidy"},
+    {"icon":"lab","title":"Always trying","text":"something new","link":"https://example.com/ideas"},
+    {"icon":"book","title":"Blog","text":"notes on small tools","link":"https://example.com/blog"},
+    {"icon":"chat","title":"Say hello","text":"I read everything","link":"https://example.com/contact"}
+  ],
+  "projects": [
+    {"name":"Tidy","kind":"terminal","status":"Stable","text":"One command that *sorts* a messy downloads folder and tells you what it *moved.*","link":"https://example.com/tidy","button":"Get Tidy","tags":["One command","No setup"]},
+    {"name":"Nudge","kind":"mobile","status":"Beta","text":"A reminder app that asks *once,* then leaves you *alone.*","link":"https://example.com/nudge","button":"Try Nudge","tags":["Phone"]},
+    {"name":"Beanstalk","kind":"data","text":"Turns a plain spreadsheet into a *chart* you can *explain* in one sentence.","link":"https://example.com/beanstalk","button":"See a chart","tags":["Spreadsheets"]},
+    {"name":"Moss Run","kind":"game","text":"A two minute *platform game* for waiting rooms and slow *trains.*","link":"https://example.com/moss-run","button":"Play it","tags":["Two minutes"]}
+  ],
+  "lab": {"title":"In the *lab*","text":"Half of my ideas *break.* The other half end up on the shelf *above.* Bring me one to try.","link":"https://example.com/ideas","button":"Send me an idea"},
+  "linksTitle": "Got a *small* problem?",
+  "links": [
+    {"label":"Write to me","url":"https://example.com/contact"},
+    {"label":"My website","url":"https://example.com"},
+    {"label":"My blog","url":"https://example.com/blog"}
+  ]
+}

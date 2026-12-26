@@ -1,0 +1,21 @@
+{
+  "username": "your-username",
+  "name": "Zoë Maren",
+  "greeting": "Greetings from",
+  "headline": "I make *maps* that feel like postcards.",
+  "about": "I draw *places* I miss, then code them so you can *walk* through them.",
+  "theme": "sunset",
+  "look": { "opening": "squares", "cell": "dot", "line": "thread", "badge": "circle" },
+  "scene": { "drawing": "room.svg" },
+  "badges": [
+    { "icon": "pin", "title": "By the sea", "text": "most of the year" },
+    { "icon": "pen", "title": "Drawn by hand", "text": "then coded" },
+    { "icon": "camera", "title": "Field notes", "text": "every Sunday" }
+  ],
+  "projects": [
+    { "name": "Slow Atlas", "kind": "creative", "text": "A map you *wander* instead of search.", "link": "https://example.com/atlas", "button": "Wander" },
+    { "name": "Tide Table", "kind": "mobile", "text": "Tells you when the beach is *widest.*", "link": "https://example.com/tide", "button": "Check the tide" }
+  ],
+  "service": { "title": "Trip still a *mess?*", "text": "Send me the tabs, pins and screenshots. You get one *route.*", "words": ["tabs", "pins", "notes"], "steps": ["Send it", "I draw it", "You go"], "link": "https://example.com/route", "button": "Start here" },
+  "links": [{ "label": "See the maps", "url": "https://example.com" }]
+}

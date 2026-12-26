@@ -1,0 +1,20 @@
+{
+  "username": "your-username",
+  "name": "Tariq Oland",
+  "greeting": "Drawn up by",
+  "headline": "I take *slow* systems apart and put them back *faster.*",
+  "about": "Every system is a *machine* someone drew once. I find the part that *drags,* and redraw it.",
+  "theme": { "accent": "#7CC4FF", "second": "#FFD27A", "bg": "#0F2036", "deep": "#0A1626" },
+  "look": { "opening": "squares", "cell": "dash", "line": "circuit", "badge": "square" },
+  "scene": { "drawing": "room.svg" },
+  "badges": [
+    { "icon": "bolt", "title": "Profiler first", "text": "guess later" },
+    { "icon": "tools", "title": "Three tools", "text": "all measured" }
+  ],
+  "projects": [
+    { "name": "Drag Finder", "kind": "data", "text": "Shows the *one* query that slows everything down.", "link": "https://example.com/drag", "button": "Find the drag" },
+    { "name": "Relay", "kind": "automation", "text": "Moves jobs between queues without *dropping* any.", "link": "https://example.com/relay", "button": "See it run" },
+    { "name": "Stopwatch", "kind": "terminal", "text": "Times any command *fairly,* ten runs at a time.", "link": "https://example.com/stopwatch", "button": "Time something" }
+  ],
+  "links": [{ "label": "Send me a slow one", "url": "https://example.com/contact" }]
+}

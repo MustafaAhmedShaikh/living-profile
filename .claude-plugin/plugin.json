@@ -1,0 +1,10 @@
+{
+  "name": "living-profile",
+  "version": "1.0.0",
+  "description": "Turns your GitHub profile into one animated page starring your own character. Your name builds itself out of contribution squares, in any style you point to.",
+  "author": { "name": "Mustafa Ahmed Shaikh", "url": "https://github.com/MustafaAhmedShaikh" },
+  "homepage": "https://github.com/MustafaAhmedShaikh/living-profile",
+  "repository": "https://github.com/MustafaAhmedShaikh/living-profile",
+  "license": "MIT",
+  "keywords": ["github-profile", "readme", "animation", "svg", "character", "avatar", "contribution-graph", "github-profile-readme"]
+}
